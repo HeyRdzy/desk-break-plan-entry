@@ -22,22 +22,22 @@ day, (4) beginner-followable in ≤5 minutes a day, (5) real desk-strain relief.
 The strict winner is written to `/output/entry.txt`.
 
 ```sh
-node main.ts        # writes /output/entry.txt (985 chars)
+node main.ts        # writes /output/entry.txt (994 chars)
 node test.mjs       # local gate + beginner-follow verification
 ```
 
 ## Entry
 
 ```
-7-Day Desk-Break Plan: 5 min, no equipment, at your desk.
+7-Day Desk-Break Plan: 5 min, no equipment.
 Mon 9:30 — Eyes + neck: 20-20-20 rule, look 20 ft away 20 sec x3; slow neck rolls, 5 each way; chin tucks, hold 3 sec x8.
-Tue 11:00 — Shoulders + posture: shoulder shrugs, 10 slow reps; shoulder-blade squeezes, hold 5 sec x8; sit tall 30 sec.
-Wed after lunch — Breath + spine: box breathing 4-4-4, x4 rounds; seated spinal twist, hold 15 sec each side x2.
-Thu 3pm — Eyes + wrists: 20-20-20, 20 sec x3; wrist circles, 10 each way; finger spreads, hold 5 sec x5; standing calf raises, 10 slow.
-Fri 10:00 — Chest + posture: clasp hands behind back, hold 15 sec x2; shoulder rolls, 10; chin tucks, hold 3 sec x8.
-Sat 10:00 — Full reset: neck rolls, 5 each way; seated twist, hold 15 sec each side x2; box breathing 4-4-4 x4; 20-20-20, 20 sec x2.
-Sun evening — Gentle close: shoulder shrugs, 10 slow reps; wrist circles, 10 each way; breathe in 4, out 6, x5; sit tall 30 sec.
-Stop if anything hurts; keep every move gentle and slow.
+Tue 11:00 — Shoulders + posture: shoulder shrugs, 10 slow reps; shoulder-blade squeezes, hold 5 sec x8; sit tall 30 sec, shoulders back, chin level.
+Wed after lunch — Breath + spine: box breathing 4-4-4 x4; seated spinal twist, hold 15 sec each side x2.
+Thu 3pm — Eyes + wrists: 20-20-20, 20 sec x3; wrist circles, 10 each way; finger spreads, hold 5 sec x5; calf raises, 10 slow.
+Fri 10:00 — Chest + posture: clasp hands behind back, hold 15 sec x2; shoulder rolls, 10.
+Sat 10:00 — Full reset: neck rolls, 5 each way; seated twist, hold 15 sec each side x2; box breathing 4-4-4 x4.
+Sun evening — Gentle close: shoulder shrugs, 10 reps; wrist circles, 10 each way; breathe in 4, out 6, x5.
+Tips: hold your desk for calf raises; if dizzy, swap neck rolls for half-circles; skip any move that pinches — gentle stretch, never pain.
 ```
 
 Competition: https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309
